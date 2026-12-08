@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ja" data-lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Basanta | Portfolio</title>
+  <meta name="description" content="Basanta — aspiring network / infrastructure engineer based in Tokyo.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a href="#top" class="brand">Basanta</a>
+      <nav aria-label="Sections">
+        <a href="#projects"><span lang="ja">プロジェクト</span><span lang="en">Projects</span></a>
+        <a href="#skills"><span lang="ja">スキル</span><span lang="en">Skills</span></a>
+        <a href="#experience"><span lang="ja">経歴</span><span lang="en">Experience</span></a>
+        <a href="#contact"><span lang="ja">連絡先</span><span lang="en">Contact</span></a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-set-lang="ja" aria-pressed="true">日本語</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Intro -->
+    <section class="wrap intro">
+      <p class="eyebrow">
+        <span lang="ja">東京 · ネットワーク / インフラエンジニア志望</span>
+        <span lang="en">Tokyo · Aspiring network / infrastructure engineer</span>
+      </p>
+      <h1>Basanta</h1>
+      <p class="lead" lang="ja">
+        ネパール出身、東京在住。IT専門学校でプログラミングとネットワークの基礎を学び、現在はCCNAと基本情報技術者試験に向けて勉強しながら、PythonやJavaで実際に動くツールを作っています。サーバーやネットワークを安定して動かす仕事に携わりたいと考えています。
+      </p>
+      <p class="lead" lang="en">
+        Originally from Nepal, now based in Tokyo. I studied programming and networking at an IT vocational school in Japan,
+        and I'm preparing for the CCNA and the Fundamental IT Engineer Examination while building working tools in Python and Java.
+        I want to work on keeping servers and networks running reliably.
+      </p>
+      <ul class="facts">
+        <li><span class="fact-label">JLPT</span>N1</li>
+        <li><span class="fact-label">TOEIC</span>930</li>
+        <li><span class="fact-label" lang="ja">Java検定</span><span class="fact-label" lang="en">Java cert.</span><span lang="ja">2級</span><span lang="en">Level 2</span></li>
+        <li><span class="fact-label" lang="ja">学習中</span><span class="fact-label" lang="en">Studying</span>CCNA · <span lang="ja">基本情報</span><span lang="en">FE exam</span></li>
+      </ul>
+      <div class="actions">
+        <a class="button primary" href="#projects"><span lang="ja">プロジェクトを見る</span><span lang="en">See projects</span></a>
+        <a class="button" href="https://github.com/basanta1-1" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="wrap section" id="projects">
+      <h2><span lang="ja">プロジェクト</span><span lang="en">Projects</span></h2>
+
+      <article class="project featured">
+        <div class="project-body">
+          <div class="project-head">
+            <h3>server-log-analyzer</h3>
+            <span class="tag-list"><span>Python</span><span>HTML/CSS/JS</span><span>unittest</span></span>
+          </div>
+          <p lang="ja">
+        Nginx/Apacheのアクセスログを解析し、リクエスト数、4xx/5xxエラー、アクセスの多いエンドポイントやIP、応答時間（p50/p95）を集計するツールです。ターミナル出力、単体のHTMLレポート、ローカルのダッシュボードの3通りで結果を確認できます。
+      </p>
+          <p lang="en">
+            Parses Nginx/Apache access logs and summarizes request volume, 4xx/5xx errors, the busiest endpoints and IPs,
+            and response times (p50/p95). Results can be viewed in the terminal, as a standalone HTML report, or on a local dashboard.
+          </p>
+          <ul class="points">
+            <li lang="ja">Python標準ライブラリのみで実装（外部パッケージ不要）</li>
+            <li lang="en">Standard library only, nothing to install</li>
+            <li lang="ja">サンプルログから脆弱性スキャンと決済APIの障害時間帯を検出</li>
+            <li lang="en">Finds a vulnerability scan and a checkout outage in the sample log</li>
+            <li lang="ja">ログを信頼できない入力として扱い、XSSを防止。テストで確認</li>
+            <li lang="en">Treats log data as untrusted input to prevent XSS, covered by tests</li>
+          </ul>
+          <p class="links">
+            <a href="https://github.com/basanta1-1/server-log-analyzer" target="_blank" rel="noopener">
+              <span lang="ja">GitHubでコードを見る →</span><span lang="en">View code on GitHub →</span>
+            </a>
+          </p>
+        </div>
+        <figure class="project-shot">
+          <img src="assets/server-log-analyzer.png" width="1100" height="960" loading="lazy"
+               alt="server-log-analyzer dashboard showing request counts, error counts and an hourly request chart">
+        </figure>
+      </article>
+
+      <div class="project-grid">
+        <article class="project">
+          <div class="project-head">
+            <h3>java-inventory-manager</h3>
+            <span class="tag-list"><span>Java</span><span>CSV</span></span>
+          </div>
+          <p lang="ja">
+        コマンドラインで動く在庫管理ツールです。商品の登録・検索・数量変更・削除、在庫不足のアラート、在庫総額の計算ができ、データはCSVファイルに保存されます。
+      </p>
+          <p lang="en">
+            A command-line inventory tool. Add, search, update and delete products, get low-stock warnings and see total stock value.
+            Data is saved to a CSV file.
+          </p>
+          <ul class="points">
+            <li lang="ja">model / service / util に分けたクラス設計</li>
+            <li lang="en">Split into model, service and storage classes</li>
+            <li lang="ja">入力チェックと例外処理（数値以外・マイナス値・ID重複）</li>
+            <li lang="en">Input validation and error handling (non-numbers, negatives, duplicate IDs)</li>
+          </ul>
+          <p class="links">
+            <a href="https://github.com/basanta1-1/java-inventory-manager" target="_blank" rel="noopener">
+              <span lang="ja">GitHubでコードを見る →</span><span lang="en">View code on GitHub →</span>
+            </a>
+          </p>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <h3>MANTRA FC Goal Tracker</h3>
+            <span class="tag-list"><span>Web app</span></span>
+          </div>
+          <p lang="ja">
+        フットサルチーム「MANTRA FC」のためのゴール記録アプリです。試合ごとのゴールを記録し、選手ごとの得点を確認できます。
+      </p>
+          <p lang="en">
+            A goal-tracking app for the futsal team MANTRA FC. It records goals from each match and shows each player's total.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="wrap section" id="skills">
+      <h2><span lang="ja">スキル</span><span lang="en">Skills</span></h2>
+      <div class="skill-grid">
+        <div>
+          <h3><span lang="ja">プログラミング</span><span lang="en">Programming</span></h3>
+          <ul class="plain">
+            <li>Python</li>
+            <li>Java <span class="muted"><span lang="ja">（Java検定2級）</span><span lang="en">(Java certification, Level 2)</span></span></li>
+            <li>HTML / CSS / JavaScript</li>
+            <li>Django <span class="muted"><span lang="ja">（学習中）</span><span lang="en">(learning)</span></span></li>
+          </ul>
+        </div>
+        <div>
+          <h3><span lang="ja">ネットワーク・インフラ</span><span lang="en">Networking &amp; infrastructure</span></h3>
+          <ul class="plain">
+            <li lang="ja">TCP/IP・HTTPの基礎</li>
+            <li lang="en">TCP/IP and HTTP fundamentals</li>
+            <li lang="ja">Webサーバーのアクセスログ解析</li>
+            <li lang="en">Web server access log analysis</li>
+            <li>CCNA <span class="muted"><span lang="ja">（取得に向けて学習中）</span><span lang="en">(studying)</span></span></li>
+          </ul>
+        </div>
+        <div>
+          <h3><span lang="ja">ツール</span><span lang="en">Tools</span></h3>
+          <ul class="plain">
+            <li>Git / GitHub</li>
+            <li>VS Code</li>
+            <li lang="ja">ターミナル（macOS）</li>
+            <li lang="en">Terminal (macOS)</li>
+          </ul>
+        </div>
+        <div>
+          <h3><span lang="ja">言語</span><span lang="en">Languages</span></h3>
+          <ul class="plain">
+            <li><span lang="ja">ネパール語</span><span lang="en">Nepali</span> <span class="muted"><span lang="ja">（母語）</span><span lang="en">(native)</span></span></li>
+            <li><span lang="ja">日本語</span><span lang="en">Japanese</span> <span class="muted">(JLPT N1)</span></li>
+            <li><span lang="ja">英語</span><span lang="en">English</span> <span class="muted">(TOEIC 930)</span></li>
+            <li><span lang="ja">ベンガル語</span><span lang="en">Bengali</span> <span class="muted"><span lang="ja">（日常会話の一部）</span><span lang="en">(basic)</span></span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & study -->
+    <section class="wrap section" id="experience">
+      <h2><span lang="ja">経歴・学習</span><span lang="en">Experience &amp; study</span></h2>
+      <ol class="timeline">
+        <li>
+          <div class="t-when"><span lang="ja">現在</span><span lang="en">Now</span></div>
+          <div>
+            <h3><span lang="ja">資格学習</span><span lang="en">Certification study</span></h3>
+            <p lang="ja">
+        CCNAと基本情報技術者試験（FE）の取得に向けて勉強中。
+      </p>
+            <p lang="en">Preparing for the CCNA and the Fundamental Information Technology Engineer Examination (FE).</p>
+          </div>
+        </li>
+        <li>
+          <div class="t-when"><span lang="ja">アルバイト</span><span lang="en">Part-time</span></div>
+          <div>
+            <h3><span lang="ja">チームラボ お台場 — チケット販売・接客</span><span lang="en">teamLab Odaiba — Ticketing &amp; customer service</span></h3>
+            <p lang="ja">
+        主に海外からのお客様に対して、日本語・英語でチケット販売と案内を担当。
+      </p>
+            <p lang="en">Selling tickets and helping visitors, mostly from overseas, in Japanese and English.</p>
+          </div>
+        </li>
+        <li>
+          <div class="t-when"><span lang="ja">アルバイト</span><span lang="en">Part-time</span></div>
+          <div>
+            <h3><span lang="ja">バーガーキング — シフト管理</span><span lang="en">Burger King Japan — Shift management</span></h3>
+            <p lang="ja">
+        シフト作成、売上報告、エリアマネージャーとの連携、店舗機器のトラブル対応を担当。
+      </p>
+            <p lang="en">Shift scheduling, sales reporting, working with the area supervisor, and troubleshooting store equipment.</p>
+          </div>
+        </li>
+        <li>
+          <div class="t-when"><span lang="ja">学歴</span><span lang="en">Education</span></div>
+          <div>
+            <h3><span lang="ja">IT専門学校</span><span lang="en">IT vocational school (専門学校), Japan</span></h3>
+            <p lang="ja">
+        プログラミング、ネットワーク、ITの基礎を学習。Java検定2級を取得。
+      </p>
+            <p lang="en">Studied programming, networking and IT fundamentals. Earned the Java Programming certification, Level 2.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Contact -->
+    <section class="wrap section" id="contact">
+      <h2><span lang="ja">連絡先</span><span lang="en">Contact</span></h2>
+      <p lang="ja">
+        ネットワーク・インフラ分野の正社員ポジションを探しています。お気軽にご連絡ください。
+      </p>
+      <p lang="en">I'm looking for a full-time role in networking or infrastructure in Tokyo. Feel free to get in touch.</p>
+      <ul class="contact">
+        <li><span class="fact-label">GitHub</span><a href="https://github.com/basanta1-1" target="_blank" rel="noopener">github.com/basanta1-1</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>© 2026 Basanta</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
