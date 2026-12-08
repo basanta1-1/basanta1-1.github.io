@@ -3,295 +3,165 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Basanta Thapa | Portfolio</title>
-  <meta name="description" content="Basanta Thapa — looking for SE / programmer roles in Tokyo. Python, Java, Django, SQL, Linux.">
+  <title>Basanta Thapa</title>
+  <meta name="description" content="Basanta Thapa — SE / programmer in Tokyo. Python, Java, Django, SQL, Linux.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="topbar">
-    <div class="wrap topbar-inner">
-      <a href="#top" class="brand"><span class="brand-mark">BT</span>Basanta Thapa</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a href="#top" class="home">Basanta Thapa</a>
       <nav aria-label="Sections">
-        <a href="#projects"><span lang="ja">プロジェクト</span><span lang="en">Projects</span></a>
+        <a href="#work"><span lang="ja">制作物</span><span lang="en">Work</span></a>
         <a href="#skills"><span lang="ja">スキル</span><span lang="en">Skills</span></a>
-        <a href="#experience"><span lang="ja">経歴</span><span lang="en">Experience</span></a>
+        <a href="#background"><span lang="ja">経歴</span><span lang="en">Background</span></a>
         <a href="#contact"><span lang="ja">連絡先</span><span lang="en">Contact</span></a>
       </nav>
-      <div class="lang-switch" role="group" aria-label="Language">
+      <div class="lang" role="group" aria-label="Language">
         <button type="button" data-set-lang="ja" aria-pressed="true">日本語</button>
-        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" data-set-lang="en" aria-pressed="false">English</button>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- Intro -->
-    <section class="hero">
-      <div class="wrap hero-inner">
-        <div class="hero-text">
-          <p class="status">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span lang="ja">SE・プログラマー（PG）として就職先を探しています</span>
-            <span lang="en">Open to SE / programmer roles in Tokyo</span>
-          </p>
-          <h1>Basanta Thapa</h1>
-          <p class="role">
-            <span lang="ja">システムエンジニア / プログラマー志望 · 東京</span>
-            <span lang="en">Aspiring systems engineer / programmer · Tokyo</span>
-          </p>
-          <p class="lead" lang="ja">
-            ネパール出身、東京在住。IT専門学校でプログラミングとネットワークを学び、Python・Java・Djangoを使って実際に動くツールやWebアプリを作っています。SE・プログラマーとして、使う人の役に立つシステムづくりに関わりたいと考えています。
-          </p>
-          <p class="lead" lang="en">
-            Originally from Nepal, now based in Tokyo. I studied programming and networking at an IT vocational school in Japan,
-            and I build working tools and web apps with Python, Java and Django. I want to work as a systems engineer or programmer,
-            building systems that are genuinely useful to the people who use them.
-          </p>
-          <div class="actions">
-            <a class="button primary" href="#projects"><span lang="ja">プロジェクトを見る</span><span lang="en">See my projects</span></a>
-            <a class="button" href="#contact"><span lang="ja">連絡する</span><span lang="en">Get in touch</span></a>
-            <a class="button ghost" href="https://github.com/basanta1-1" target="_blank" rel="noopener">GitHub ↗</a>
-          </div>
-        </div>
+    <section class="wrap intro">
+      <div class="intro-text">
+        <h1>Basanta Thapa</h1>
+        <p class="aim" lang="ja">SE・プログラマーとして働ける会社を探しています。</p>
+        <p class="aim" lang="en">Looking for work as a systems engineer or programmer in Tokyo.</p>
 
-        <figure class="portrait">
-          <img src="assets/photo.jpg" width="600" height="800" alt="Basanta Thapa">
-        </figure>
+        <p class="lead" lang="ja">ネパール出身、東京在住。IT専門学校でプログラミングとネットワークを学び、今はPython、Java、Djangoで実際に動くツールやWebアプリを作っています。日本語、英語、ネパール語、ヒンディー語で仕事ができます。</p>
+        <p class="lead" lang="en">I'm from Nepal and live in Tokyo. I studied programming and networking at an IT vocational school here, and I build working tools and web apps with Python, Java and Django. I can work in Japanese, English, Nepali and Hindi.</p>
+
+        <p class="intro-links">
+          <a href="mailto:basantachettri77@gmail.com">basantachettri77@gmail.com</a>
+          <a href="https://github.com/basanta1-1" target="_blank" rel="noopener">github.com/basanta1-1</a>
+        </p>
       </div>
 
-      <div class="wrap">
-        <ul class="facts">
-          <li><span class="fact-value">N1</span><span class="fact-label">JLPT</span></li>
-          <li><span class="fact-value">930</span><span class="fact-label">TOEIC</span></li>
-          <li>
-            <span class="fact-value"><span lang="ja">2級</span><span lang="en">Lv. 2</span></span>
-            <span class="fact-label"><span lang="ja">Java検定</span><span lang="en">Java certification</span></span>
-          </li>
-          <li>
-            <span class="fact-value">CCNA · FE</span>
-            <span class="fact-label"><span lang="ja">取得に向けて学習中</span><span lang="en">Currently studying</span></span>
-          </li>
-        </ul>
-      </div>
+      <figure class="portrait">
+        <img src="assets/photo.jpg?v=2" width="600" height="800" alt="Basanta Thapa">
+        <figcaption class="kana" lang="ja">バサンタ・タパ</figcaption>
+      </figure>
     </section>
 
-    <!-- Projects -->
-    <section class="wrap section" id="projects">
-      <header class="section-head">
-        <span class="section-num">01</span>
-        <h2><span lang="ja">プロジェクト</span><span lang="en">Projects</span></h2>
-      </header>
+    <section class="wrap credentials" aria-label="Certifications">
+      <dl>
+        <div><dt>JLPT</dt><dd>N1</dd></div>
+        <div><dt>TOEIC</dt><dd>930</dd></div>
+        <div>
+          <dt><span lang="ja">Java プログラミング能力認定</span><span lang="en">Java Programming Certification</span></dt>
+          <dd><span lang="ja">2級</span><span lang="en">Level 2</span></dd>
+        </div>
+        <div>
+          <dt><span lang="ja">学習中</span><span lang="en">Studying for</span></dt>
+          <dd>CCNA, <span lang="ja">基本情報</span><span lang="en">FE</span></dd>
+        </div>
+      </dl>
+    </section>
 
-      <article class="project featured">
-        <div class="project-body">
-          <div class="project-head">
-            <h3>server-log-analyzer</h3>
-            <span class="tag-list"><span>Python</span><span>HTML/CSS/JS</span><span>unittest</span></span>
-          </div>
-          <p lang="ja">
-            Nginx/Apacheのアクセスログを解析し、リクエスト数、4xx/5xxエラー、アクセスの多いエンドポイントやIP、応答時間（p50/p95）を集計するツールです。ターミナル出力、単体のHTMLレポート、ローカルのダッシュボードの3通りで結果を確認できます。
-          </p>
-          <p lang="en">
-            Parses Nginx/Apache access logs and summarizes request volume, 4xx/5xx errors, the busiest endpoints and IPs,
-            and response times (p50/p95). Results can be viewed in the terminal, as a standalone HTML report, or on a local dashboard.
-          </p>
-          <ul class="points">
-            <li lang="ja">Python標準ライブラリのみで実装（外部パッケージ不要）</li>
-            <li lang="en">Standard library only, nothing to install</li>
-            <li lang="ja">サンプルログから脆弱性スキャンと決済APIの障害時間帯を検出</li>
-            <li lang="en">Finds a vulnerability scan and a checkout outage in the sample log</li>
-            <li lang="ja">ログを信頼できない入力として扱い、XSSを防止。テストで確認</li>
-            <li lang="en">Treats log data as untrusted input to prevent XSS, covered by tests</li>
-          </ul>
-          <p class="links">
-            <a href="https://github.com/basanta1-1/server-log-analyzer" target="_blank" rel="noopener">
-              <span lang="ja">コードを見る ↗</span><span lang="en">View code ↗</span>
-            </a>
+    <section class="wrap block" id="work">
+      <h2><span lang="ja">制作物</span><span lang="en">Work</span></h2>
+
+      <article class="work work-lead">
+        <div class="work-text">
+          <h3>server-log-analyzer</h3>
+          <p class="stack">Python, HTML, CSS, JavaScript</p>
+          <p lang="ja">Webサーバーのアクセスログを読み込み、エラーの数、アクセスの多いページやIP、応答の遅さを集計するツールです。サンプルログからは、深夜の脆弱性スキャンと午後の決済APIの障害を見つけられます。</p>
+          <p lang="en">Reads web server access logs and summarizes errors, the busiest pages and IP addresses, and slow responses. In the sample log it picks out a late-night vulnerability scan and an afternoon checkout outage.</p>
+          <p lang="ja">Python標準ライブラリだけで書き、テスト付き。ログは外部からの入力として安全に扱っています。</p>
+          <p lang="en">Written with the Python standard library only, with tests, and log data is handled safely as untrusted input.</p>
+          <p class="work-links">
+            <a href="https://github.com/basanta1-1/server-log-analyzer" target="_blank" rel="noopener"><span lang="ja">コードを見る</span><span lang="en">View the code</span></a>
           </p>
         </div>
-        <figure class="project-shot">
-          <img src="assets/server-log-analyzer.png" width="1100" height="960" loading="lazy"
-               alt="server-log-analyzer dashboard showing request counts, error counts and an hourly request chart">
-        </figure>
+        <img class="work-shot" src="assets/server-log-analyzer.png" width="1100" height="960" loading="lazy"
+             alt="Dashboard showing request totals, error counts and requests per hour">
       </article>
 
-      <div class="project-grid">
-        <article class="project">
-          <div class="project-head">
-            <h3>MANTRA FC Goal Tracker</h3>
-            <span class="tag-list"><span>JavaScript</span><span>localStorage</span></span>
-          </div>
-          <p lang="ja">
-            フットサルチーム「MANTRA FC」の試合結果・得点・アシストを記録するWebアプリです。勝敗成績、得点ランキング、試合履歴を自動で集計します。
-          </p>
-          <p lang="en">
-            A web app for the futsal team MANTRA FC that records match results, goals and assists, and works out the team record, top scorers and match history.
-          </p>
-          <ul class="points">
-            <li lang="ja">フレームワークなしのJavaScriptで実装</li>
-            <li lang="en">Plain JavaScript, no frameworks</li>
-            <li lang="ja">入力チェック（得点数の整合性・選手の重複）とJSONでのバックアップ</li>
-            <li lang="en">Input checks (goal totals, duplicate players) and JSON backup/restore</li>
-          </ul>
-          <p class="links">
-            <a href="https://basanta1-1.github.io/mantra-fc-goal-tracker/" target="_blank" rel="noopener">
-              <span lang="ja">デモを開く ↗</span><span lang="en">Live demo ↗</span>
-            </a>
-            <a href="https://github.com/basanta1-1/mantra-fc-goal-tracker" target="_blank" rel="noopener">
-              <span lang="ja">コード ↗</span><span lang="en">Code ↗</span>
-            </a>
+      <div class="work-pair">
+        <article class="work">
+          <h3>MANTRA FC Goal Tracker</h3>
+          <p class="stack">JavaScript, HTML, CSS</p>
+          <p lang="ja">フットサルチームMANTRA FCの試合結果、得点、アシストを記録するWebアプリ。勝敗や得点ランキングを自動で計算します。ブラウザですぐに試せます。</p>
+          <p lang="en">A web app for the futsal team MANTRA FC that records results, goals and assists, and works out the team record and top scorers. You can try it in the browser.</p>
+          <p class="work-links">
+            <a href="https://basanta1-1.github.io/mantra-fc-goal-tracker/" target="_blank" rel="noopener"><span lang="ja">アプリを開く</span><span lang="en">Open the app</span></a>
+            <a href="https://github.com/basanta1-1/mantra-fc-goal-tracker" target="_blank" rel="noopener"><span lang="ja">コード</span><span lang="en">Code</span></a>
           </p>
         </article>
 
-        <article class="project">
-          <div class="project-head">
-            <h3>java-inventory-manager</h3>
-            <span class="tag-list"><span>Java</span><span>CSV</span></span>
-          </div>
-          <p lang="ja">
-            コマンドラインで動く在庫管理ツールです。商品の登録・検索・数量変更・削除、在庫不足のアラート、在庫総額の計算ができ、データはCSVファイルに保存されます。
-          </p>
-          <p lang="en">
-            A command-line inventory tool. Add, search, update and delete products, get low-stock warnings and see total stock value.
-            Data is saved to a CSV file.
-          </p>
-          <ul class="points">
-            <li lang="ja">model / service / util に分けたクラス設計</li>
-            <li lang="en">Split into model, service and storage classes</li>
-            <li lang="ja">入力チェックと例外処理（数値以外・マイナス値・ID重複）</li>
-            <li lang="en">Input validation and error handling (non-numbers, negatives, duplicate IDs)</li>
-          </ul>
-          <p class="links">
-            <a href="https://github.com/basanta1-1/java-inventory-manager" target="_blank" rel="noopener">
-              <span lang="ja">コードを見る ↗</span><span lang="en">View code ↗</span>
-            </a>
+        <article class="work">
+          <h3>java-inventory-manager</h3>
+          <p class="stack">Java</p>
+          <p lang="ja">コマンドラインで使う在庫管理ツール。商品の登録、検索、数量変更、在庫不足の通知ができ、データはCSVに保存します。</p>
+          <p lang="en">A command-line inventory tool for adding, searching and updating products, with low-stock warnings. Data is saved to a CSV file.</p>
+          <p class="work-links">
+            <a href="https://github.com/basanta1-1/java-inventory-manager" target="_blank" rel="noopener"><span lang="ja">コードを見る</span><span lang="en">View the code</span></a>
           </p>
         </article>
       </div>
     </section>
 
-    <!-- Skills -->
-    <section class="wrap section" id="skills">
-      <header class="section-head">
-        <span class="section-num">02</span>
-        <h2><span lang="ja">スキル</span><span lang="en">Skills</span></h2>
-      </header>
-
-      <div class="skill-grid">
-        <div class="skill-card">
-          <h3><span lang="ja">言語・フレームワーク</span><span lang="en">Languages &amp; frameworks</span></h3>
-          <ul class="chips">
-            <li>Python</li>
-            <li>Java <small><span lang="ja">検定2級</span><span lang="en">Lv. 2 cert.</span></small></li>
-            <li>Django</li>
-            <li>JavaScript</li>
-            <li>HTML / CSS</li>
-            <li class="basic">C++ <small><span lang="ja">基礎</span><span lang="en">basic</span></small></li>
-            <li class="basic">Rust <small><span lang="ja">基礎</span><span lang="en">basic</span></small></li>
-          </ul>
-        </div>
-
-        <div class="skill-card">
-          <h3><span lang="ja">データベース</span><span lang="en">Databases</span></h3>
-          <ul class="chips">
-            <li class="basic">SQL <small><span lang="ja">基礎</span><span lang="en">basic</span></small></li>
-            <li class="basic"><span lang="ja">データベース設計</span><span lang="en">Database design</span> <small><span lang="ja">基礎</span><span lang="en">basic</span></small></li>
-          </ul>
-        </div>
-
-        <div class="skill-card">
-          <h3><span lang="ja">インフラ・ツール</span><span lang="en">Infrastructure &amp; tools</span></h3>
-          <ul class="chips">
-            <li>Linux</li>
-            <li>Git / GitHub</li>
-            <li>TCP/IP · HTTP</li>
-            <li>VS Code</li>
-            <li class="studying">CCNA <small><span lang="ja">学習中</span><span lang="en">studying</span></small></li>
-          </ul>
-        </div>
-
-        <div class="skill-card">
-          <h3><span lang="ja">語学</span><span lang="en">Spoken languages</span></h3>
-          <ul class="chips">
-            <li><span lang="ja">ネパール語</span><span lang="en">Nepali</span> <small><span lang="ja">母語</span><span lang="en">native</span></small></li>
-            <li><span lang="ja">ヒンディー語</span><span lang="en">Hindi</span> <small><span lang="ja">ネイティブ</span><span lang="en">native</span></small></li>
-            <li><span lang="ja">日本語</span><span lang="en">Japanese</span> <small>JLPT N1</small></li>
-            <li><span lang="ja">英語</span><span lang="en">English</span> <small>TOEIC 930</small></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- Experience & study -->
-    <section class="wrap section" id="experience">
-      <header class="section-head">
-        <span class="section-num">03</span>
-        <h2><span lang="ja">経歴・学習</span><span lang="en">Experience &amp; study</span></h2>
-      </header>
-      <ol class="timeline">
-        <li>
-          <div class="t-when"><span lang="ja">現在</span><span lang="en">Now</span></div>
-          <div>
-            <h3><span lang="ja">資格学習</span><span lang="en">Certification study</span></h3>
-            <p lang="ja">CCNAと基本情報技術者試験（FE）の取得に向けて勉強中。</p>
-            <p lang="en">Preparing for the CCNA and the Fundamental Information Technology Engineer Examination (FE).</p>
-          </div>
-        </li>
-        <li>
-          <div class="t-when"><span lang="ja">アルバイト</span><span lang="en">Part-time</span></div>
-          <div>
-            <h3><span lang="ja">チームラボ お台場 — チケット販売・接客</span><span lang="en">teamLab Odaiba — Ticketing &amp; customer service</span></h3>
-            <p lang="ja">主に海外からのお客様に対して、日本語・英語でチケット販売と案内を担当。</p>
-            <p lang="en">Selling tickets and helping visitors, mostly from overseas, in Japanese and English.</p>
-          </div>
-        </li>
-        <li>
-          <div class="t-when"><span lang="ja">アルバイト</span><span lang="en">Part-time</span></div>
-          <div>
-            <h3><span lang="ja">バーガーキング — シフト管理</span><span lang="en">Burger King Japan — Shift management</span></h3>
-            <p lang="ja">シフト作成、売上報告、エリアマネージャーとの連携、店舗機器のトラブル対応を担当。</p>
-            <p lang="en">Shift scheduling, sales reporting, working with the area supervisor, and troubleshooting store equipment.</p>
-          </div>
-        </li>
-        <li>
-          <div class="t-when"><span lang="ja">学歴</span><span lang="en">Education</span></div>
-          <div>
-            <h3><span lang="ja">IT専門学校</span><span lang="en">IT vocational school (専門学校), Japan</span></h3>
-            <p lang="ja">プログラミング、ネットワーク、ITの基礎を学習。Java検定2級を取得。</p>
-            <p lang="en">Studied programming, networking and IT fundamentals. Earned the Java Programming certification, Level 2.</p>
-          </div>
-        </li>
-      </ol>
-    </section>
-
-    <!-- Contact -->
-    <section class="wrap section" id="contact">
-      <header class="section-head">
-        <span class="section-num">04</span>
-        <h2><span lang="ja">連絡先</span><span lang="en">Contact</span></h2>
-      </header>
-      <div class="contact-card">
+    <section class="wrap block" id="skills">
+      <h2><span lang="ja">スキル</span><span lang="en">Skills</span></h2>
+      <dl class="rows">
         <div>
-          <p class="contact-lead" lang="ja">SE・プログラマー（PG）としての正社員ポジションを探しています。お気軽にご連絡ください。</p>
-          <p class="contact-lead" lang="en">I'm looking for a full-time SE or programmer role in Tokyo. Feel free to get in touch.</p>
+          <dt><span lang="ja">よく使う</span><span lang="en">Work with daily</span></dt>
+          <dd>Python, Java, Django, JavaScript, HTML, CSS, Git</dd>
         </div>
-        <ul class="contact-list">
-          <li>
-            <span class="contact-label">Email</span>
-            <a href="mailto:basantachettri77@gmail.com">basantachettri77@gmail.com</a>
-          </li>
-          <li>
-            <span class="contact-label">GitHub</span>
-            <a href="https://github.com/basanta1-1" target="_blank" rel="noopener">github.com/basanta1-1</a>
-          </li>
-        </ul>
-      </div>
+        <div>
+          <dt><span lang="ja">基礎</span><span lang="en">Basics</span></dt>
+          <dd>SQL, <span lang="ja">データベース設計</span><span lang="en">database design</span>, C++, Rust</dd>
+        </div>
+        <div>
+          <dt><span lang="ja">環境</span><span lang="en">Systems</span></dt>
+          <dd>Linux, TCP/IP, HTTP, VS Code</dd>
+        </div>
+        <div>
+          <dt><span lang="ja">言語</span><span lang="en">Languages</span></dt>
+          <dd lang="ja">日本語（N1）、英語（TOEIC 930）、ネパール語・ヒンディー語（ネイティブ）</dd>
+          <dd lang="en">Japanese (N1), English (TOEIC 930), Nepali and Hindi (native)</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="wrap block" id="background">
+      <h2><span lang="ja">経歴</span><span lang="en">Background</span></h2>
+      <dl class="rows">
+        <div>
+          <dt><span lang="ja">チームラボ お台場</span><span lang="en">teamLab Odaiba</span></dt>
+          <dd lang="ja">アルバイト。チケット販売と案内を担当し、主に海外からのお客様に日本語と英語で対応。</dd>
+          <dd lang="en">Part-time. Selling tickets and helping visitors, mostly from overseas, in Japanese and English.</dd>
+        </div>
+        <div>
+          <dt><span lang="ja">バーガーキング</span><span lang="en">Burger King Japan</span></dt>
+          <dd lang="ja">アルバイト。シフト作成、売上報告、エリアマネージャーとの連携、店舗機器のトラブル対応。</dd>
+          <dd lang="en">Part-time. Shift scheduling, sales reporting, working with the area supervisor and fixing store equipment problems.</dd>
+        </div>
+        <div>
+          <dt><span lang="ja">IT専門学校</span><span lang="en">IT vocational school</span></dt>
+          <dd lang="ja">プログラミング、ネットワーク、ITの基礎を学び、Javaプログラミング能力認定2級を取得。</dd>
+          <dd lang="en">Studied programming, networking and IT fundamentals, and earned the Java Programming Certification, Level 2.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="wrap block contact" id="contact">
+      <h2><span lang="ja">連絡先</span><span lang="en">Contact</span></h2>
+      <p lang="ja">面接やカジュアル面談のご連絡は、メールでお願いします。</p>
+      <p lang="en">For interviews or a casual chat, please email me.</p>
+      <a class="mail" href="mailto:basantachettri77@gmail.com">basantachettri77@gmail.com</a>
     </section>
   </main>
 
   <footer class="wrap footer">
     <span>© 2026 Basanta Thapa</span>
-    <a href="#top"><span lang="ja">ページ上部へ ↑</span><span lang="en">Back to top ↑</span></a>
   </footer>
 
   <script src="script.js"></script>
