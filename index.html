@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Basanta Thapa</title>
-  <meta name="description" content="Basanta Thapa - SE / programmer in Tokyo. Python, Java, JavaScript, SQL, Linux.">
+  <meta name="description" content="Basanta Thapa - SE / programmer in Tokyo. Python, Java, JavaScript, Flutter, SQL, Linux.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
@@ -70,18 +70,19 @@
 
       <article class="work work-lead">
         <div class="work-text">
-          <h3>server-log-analyzer</h3>
-          <p class="stack">Python, HTML, CSS, JavaScript</p>
-          <p lang="ja">Webサーバーのアクセスログを読み込み、エラーの数、アクセスの多いページやIP、応答の遅さを集計するツールです。サンプルログからは、深夜の脆弱性スキャンと午後の決済APIの障害を見つけられます。</p>
-          <p lang="en">Reads web server access logs and summarizes errors, the busiest pages and IP addresses, and slow responses. In the sample log it picks out a late-night vulnerability scan and an afternoon checkout outage.</p>
-          <p lang="ja">Python標準ライブラリだけで書き、テスト付き。ログは外部からの入力として安全に扱っています。</p>
-          <p lang="en">Written with the Python standard library only, with tests, and log data is handled safely as untrusted input.</p>
+          <h3>MachiNow</h3>
+          <p class="stack">Flutter (Dart), Firebase</p>
+          <p lang="ja">東京のネパール・インド料理店の空席状況を、行く前にリアルタイムで確認できるアプリです。お店はワンタップで「空席あり／混雑中／満席」と待ち時間を更新し、お客様は距離や今日のおすすめと一緒に見られます。</p>
+          <p lang="en">Shows live seat availability at Nepali and Indian restaurants in Tokyo before you go. Staff update their status and wait time with one tap, and customers see it alongside distance and today's specials.</p>
+          <p lang="ja">FlutterでiOS・Android・Webを1つのコードで開発し、Firebase Authentication と Firestore（東京リージョン）で動かしています。権限はすべてFirestoreのセキュリティルールで管理し、エミュレーターでテストしています。日本語・英語対応、新しい店舗は管理者の審査制です。</p>
+          <p lang="en">One Flutter codebase for iOS, Android and the web, running on Firebase Authentication and Firestore (Tokyo region). Every permission is enforced in Firestore security rules, tested against the emulator. Japanese and English, with admin review for new shops.</p>
           <p class="work-links">
-            <a href="https://github.com/basanta1-1/server-log-analyzer" target="_blank" rel="noopener"><span lang="ja">コードを見る</span><span lang="en">View the code</span></a>
+            <a href="https://machinow.web.app" target="_blank" rel="noopener"><span lang="ja">アプリを開く</span><span lang="en">Open the app</span></a>
+            <a href="https://github.com/basanta1-1/MachiNow2" target="_blank" rel="noopener"><span lang="ja">コード</span><span lang="en">Code</span></a>
           </p>
         </div>
-        <img class="work-shot" src="assets/server-log-analyzer.png?v=3" width="1100" height="960" loading="lazy"
-             alt="Dashboard showing request totals, error counts and requests per hour">
+        <img class="work-shot" src="assets/machinow.jpg" width="1100" height="960" loading="lazy"
+             alt="MachiNow screens: nearby restaurants with live seat status, a restaurant page, and the owner's one-tap status buttons">
       </article>
 
       <div class="work-pair">
@@ -134,11 +135,11 @@
         </div>
         <div>
           <dt><span lang="ja">基礎</span><span lang="en">Basics</span></dt>
-          <dd>SQL, <span lang="ja">データベース設計</span><span lang="en">database design</span>, Django, C++, Rust</dd>
+          <dd>Dart, Flutter, SQL, <span lang="ja">データベース設計</span><span lang="en">database design</span>, Django, C++, Rust</dd>
         </div>
         <div>
           <dt><span lang="ja">環境</span><span lang="en">Systems</span></dt>
-          <dd>Linux, TCP/IP, HTTP, VS Code, GitHub Pages, Netlify</dd>
+          <dd>Linux, TCP/IP, HTTP, VS Code, Firebase, GitHub Pages, Netlify</dd>
         </div>
         <div>
           <dt><span lang="ja">言語</span><span lang="en">Languages</span></dt>
